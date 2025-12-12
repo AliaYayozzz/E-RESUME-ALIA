@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education</title>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-image: url('https://www.toptal.com/designers/subtlepatterns/uploads/dust_scratches.png');
+        background-repeat: repeat;
+    }
+
+    header {
+        background-color: #A59088;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+        font-weight: bold;
+        font-size: 28px; /* larger logo */
+        color: #fff;
+    }
+
+    nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #fff;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+        color: #FFD700;
+    }
+
+    .education-wrapper {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    .education-wrapper h2 {
+        text-align: center;
+        font-size: 26px;
+        margin-bottom: 25px;
+        color: #4B3B3B;
+    }
+
+    .education-card {
+        background-color: #fff;
+        padding: 25px;
+        border-radius: 15px;
+        border: 1px solid #ccc;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+        display: flex;
+        gap: 20px;
+        margin-bottom: 25px;
+        transition: 0.3s;
+    }
+
+    .education-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 12px rgba(0,0,0,0.18);
+    }
+
+    .education-card img {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        border: 2px solid #ddd;
+        object-fit: cover;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    .education-card img:hover {
+        transform: scale(1.05);
+    }
+
+    .education-card h4 {
+        margin: 0;
+        color: #A59088;
+        font-size: 18px;
+        font-weight: normal;
+    }
+
+    .education-card p {
+        margin: 4px 0;
+        font-size: 14px;
+        color: #555;
+    }
+
+    .education-card p small {
+        font-size: 13px;
+        color: #777;
+    }
+
+    details summary {
+        margin-top: 10px;
+        font-size: 14px;
+        color: #4B3B3B;
+        cursor: pointer;
+    }
+
+    details ul {
+        margin-top: 10px;
+        padding-left: 20px;
+    }
+
+    details ul li {
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+
+    .modal-image {
+        cursor: pointer;
+        width: 180px;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        transition: 0.2s;
+    }
+    .modal-image:hover {
+        transform: scale(1.03);
+    }
+
+    #imgModal {
+        display: none;
+        position: fixed;
+        z-index: 9999;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        padding-top: 50px;
+        background: rgba(0,0,0,0.9);
+    }
+
+    #imgModal img {
+        margin: auto;
+        display: block;
+        width: 80%;
+        max-width: 850px;
+        border-radius: 10px;
+    }
+
+    #imgModal span {
+        position: absolute;
+        top: 20px;
+        right: 40px;
+        font-size: 40px;
+        color: white;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    footer {
+        margin-top: 40px;
+        padding: 15px 20px;
+        background-color: #ffffff;
+        border-top: 1px solid #ccc;
+        text-align: center;
+        font-size: 0.9em;
+        color: #555;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ALIA SYUHADA</div>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About me</a>
+        <a href="education.html" class="active">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="volunteers.html">Volunteers</a>
+        <a href="contact.html">Contacts</a>
+    </nav>
+</header>
+
+<div id="imgModal" onclick="closeModal()">
+    <span>&times;</span>
+    <img id="modalImg">
+</div>
+
+<div class="education-wrapper">
+    <h2>📚 My Educational Journey</h2>
+
+    <div class="education-card">
+        <a href="https://www.uitm.edu.my/" target="_blank">
+            <img src="uitmlencana.png" alt="UiTM Logo">
+        </a>
+        <div>
+            <h4>Bachelor of Information Science (Hons) Library Management</h4>
+            <p><em>UiTM Kedah (Merbok)</em> | 2023 – Present</p>
+            <p>Current CGPA: 3.39</p>
+            <details>
+                <summary>📄 View Degree Academic Documents</summary>
+                <ul>
+                    <li>Semester 1 <br><img src="dsem1.jpeg" class="modal-image" onclick="openModal('dsem1.jpeg')"></li>
+                    <li>Semester 2 <br><img src="dsem2.jpeg" class="modal-image" onclick="openModal('dsem2.jpeg')"></li>
+                    <li>Semester 3 <br><img src="dsem3.jpeg" class="modal-image" onclick="openModal('dsem3.jpeg')"></li>
+                    <li>Semester 4 <br><img src="dsem4.jpeg" class="modal-image" onclick="openModal('dsem4.jpeg')"></li>
+                    <li>Mini Transcript <br><img src="dtranscript.jpeg" class="modal-image" onclick="openModal('dtranscript.jpeg')"></li>
+                </ul>
+            </details>
+        </div>
+    </div>
+
+    <div class="education-card">
+        <a href="https://www.facebook.com/smkbukitsawa/?locale=ms_MY" target="_blank">
+            <img src="smkbslencana.jpg" alt="SMK Bukit Sawa Logo">
+        </a>
+        <div>
+            <h4>Sijil Tinggi Persekolahan Malaysia (STPM) — 2023</h4>
+            <p><em>SMK Bukit Sawa</em></p>
+            <p>Final CGPA: 3.42 | MUET: Band 3.5</p>
+            <p><small>(Semester 1–2 completed at SMK Sultan Sulaiman)</small></p>
+            <details>
+                <summary>📄 View STPM Certificates</summary>
+                <ul>
+                    <li>School Leaving Certificate <br><img src="stopstpm.jpeg" class="modal-image" onclick="openModal('stopstpm.jpeg')"></li>
+                    <li>STPM Result Slip <br><img src="resultstpm.jpeg" class="modal-image" onclick="openModal('resultstpm.jpeg')"></li>
+                </ul>
+            </details>
+        </div>
+    </div>
+
+    <div class="education-card">
+        <a href="https://www.facebook.com/smktmis/" target="_blank">
+            <img src="smktmislencana.png" alt="SMK Tengku Muhammad Ismail Logo">
+        </a>
+        <div>
+            <h4>Sijil Pelajaran Malaysia (SPM) — 2020</h4>
+            <p><em>SMK Tengku Muhammad Ismail</em></p>
+            <p>Results: 1A, 2B+, 3B, 1C+, 1C</p>
+            <details>
+                <summary>📄 View SPM Certificates</summary>
+                <ul>
+                    <li>School Leaving Certificate <br><img src="stopspm.jpeg" class="modal-image" onclick="openModal('stopspm.jpeg')"></li>
+                    <li>SPM Result Slip <br><img src="resultspm.jpeg" class="modal-image" onclick="openModal('resultspm.jpeg')"></li>
+                </ul>
+            </details>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <div class="footer-info">
+        <p>🌐 Recommended: Latest Chrome, Firefox, or Edge | 🖥️ Best View: 1280x720+</p>
+        <p class="last-updated">📅 Last Updated: 11 December 2025</p>
+    </div>
+    <p>&copy; 2025 Alia Syuhada. All rights reserved.</p>
+</footer>
+
+<script>
+function openModal(src) {
+    document.getElementById("modalImg").src = src;
+    document.getElementById("imgModal").style.display = "block";
+}
+function closeModal() {
+    document.getElementById("imgModal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
+

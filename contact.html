@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacts</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f5f5f5;
+        background-image: url('https://www.toptal.com/designers/subtlepatterns/uploads/dust_scratches.png');
+        background-repeat: repeat;
+        background-size: auto;
+        color: #333;
+    }
+
+    header {
+        background-color: #6b5b4b;
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    .logo {
+        font-weight: bold;
+        font-size: 26px;
+        color: #fff;
+    }
+
+    nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #f0f0f0;
+        font-size: 15px;
+        transition: color 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffdd57;
+    }
+
+    nav a.active {
+        color: #ffdd57;
+        font-weight: bold;
+    }
+
+    .contact-container {
+        max-width: 950px;
+        margin: 40px auto;
+        padding: 30px;
+        background-color: #ffffff;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        border-radius: 12px;
+    }
+
+    .contact-container h2 {
+        text-align: center;
+        margin-bottom: 35px;
+        color: #6b5b4b;
+        font-size: 28px;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: bold;
+        color: #444;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-family: inherit;
+        box-sizing: border-box;
+    }
+
+    textarea {
+        resize: vertical;
+    }
+
+    .submit-button {
+        background-color: #6b5b4b;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        width: 100%;
+        transition: background-color 0.3s;
+    }
+
+    .submit-button:hover {
+        background-color: #564738;
+    }
+
+    .referees-box, .dropdown-contact {
+        margin-top: 25px;
+        padding: 20px;
+        border-radius: 10px;
+        background-color: #fdfdfd;
+        border: 1px solid #e1e1e1;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .referees-box h3 {
+        color: #6b5b4b;
+        margin-top: 0;
+        border-bottom: 2px solid #ccc;
+        padding-bottom: 8px;
+    }
+
+    .referees-row {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+
+    .referee-card {
+        flex: 1;
+        min-width: 280px;
+        background-color: #fafafa;
+        padding: 15px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    }
+
+    .referee-card h4 {
+        margin: 0 0 10px 0;
+        color: #6b5b4b;
+    }
+
+    .referee-detail {
+        line-height: 1.5;
+        margin: 5px 0;
+    }
+
+    .dropdown-content a, .dropdown-content p {
+        color: #333;
+        text-decoration: none;
+        display: block;
+        margin: 3px 0;
+    }
+
+    .dropbtn {
+        background-color: #6b5b4b;
+        color: white;
+        padding: 12px;
+        font-size: 16px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        width: 100%;
+        text-align: left;
+        transition: background-color 0.3s;
+    }
+
+    .dropbtn:hover {
+        background-color: #564738;
+    }
+
+    .dropdown-content {
+        display: none;
+        padding: 10px 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        margin-top: 6px;
+        background-color: #f7f7f7;
+    }
+
+    .show {
+        display: block;
+    }
+
+    footer {
+        margin-top: 40px;
+        padding: 20px;
+        background-color: #ffffff;
+        border-top: 1px solid #ccc;
+        text-align: center;
+        font-size: 0.9em;
+        color: #555;
+    }
+
+    .footer-info {
+        margin-bottom: 10px;
+        padding-bottom: 10px;
+        border-bottom: 1px dashed #eee;
+    }
+
+    .footer-info p {
+        margin: 5px 0;
+    }
+
+    .last-updated {
+        font-style: italic;
+        color: #777;
+    }
+
+    @media (max-width: 600px) {
+        nav a { margin: 0 8px; font-size: 14px; }
+        .contact-container { padding: 20px; }
+    }
+</style>
+</head>
+<body>
+<header>
+    <div class="logo">ALIA SYUHADA</div>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About me</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="volunteers.html">Volunteers</a>
+        <a href="contact.html" class="active">Contacts</a>
+    </nav>
+</header>
+
+<div class="contact-container">
+    <h2>📧 Get In Touch</h2>
+
+    <!-- Contact Form -->
+    <section id="contact-form">
+        <h3>Send a Message</h3>
+        <form action="submit_form.php" method="POST"> 
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject">
+            </div>
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="submit-button">Submit Message</button>
+        </form>
+    </section>
+
+    <!-- Personal Contact Info -->
+    <section id="personal-contact" class="referees-box">
+        <h3>📞 Contact Me Directly</h3>
+
+        <div class="dropdown-contact">
+            <button class="dropbtn">📧 Email</button>
+            <div class="dropdown-content">
+                <a href="mailto:aliasyuhada0502@gmail.com">aliasyuhada0502@gmail.com</a>
+            </div>
+        </div>
+
+        <div class="dropdown-contact">
+            <button class="dropbtn">📱 Call</button>
+            <div class="dropdown-content">
+                <p>013-9377651</p>
+            </div>
+        </div>
+
+        <div class="dropdown-contact">
+            <button class="dropbtn">📸 Instagram</button>
+            <div class="dropdown-content">
+                <a href="https://www.instagram.com/Yayozzz1_" target="_blank">@Yayozzz1_</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Referees Section Side by Side -->
+    <section id="referees-info" class="referees-box">
+        <h3>References Available Upon Request</h3>
+        <p>For professional inquiries, please contact the following individuals directly.</p>
+        <div class="referees-row">
+            <div class="referee-card">
+                <h4>Mahadi Bin Mahmood</h4>
+                <div class="referee-detail"><strong>Email:</strong> <a href="mailto:mahadi147@uitm.edu.my">mahadi147@uitm.edu.my</a></div>
+                <div class="referee-detail"><strong>Phone:</strong> 04-456 2605</div>
+            </div>
+            <div class="referee-card">
+                <h4>Khatijah Binti Mamat</h4>
+                <div class="referee-detail"><strong>Email:</strong> <a href="mailto:khatijahmamat4@gmail.com">khatijahmamat4@gmail.com</a></div>
+                <div class="referee-detail"><strong>Phone:</strong> 019-9198296</div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <div class="footer-info">
+        <p>🌐 Recommended: Latest Chrome, Firefox, or Edge | 🖥️ Resolution: 1280x720 or higher</p>
+        <p class="last-updated">📅 Last Updated: 11 December 2025</p>
+    </div>
+    <center>
+        <p>&copy; 2025 Alia Syuhada. All rights reserved.</p>
+    </center>
+</footer>
+
+<script>
+    // Dropdown toggle
+    document.querySelectorAll('.dropbtn').forEach(button => {
+        button.addEventListener('click', () => {
+            const content = button.nextElementSibling;
+            content.classList.toggle('show');
+        });
+    });
+
+    // Close dropdowns if clicked outside
+    window.addEventListener('click', function(e) {
+        if (!e.target.matches('.dropbtn')) {
+            document.querySelectorAll('.dropdown-content').forEach(dc => {
+                dc.classList.remove('show');
+            });
+        }
+    });
+</script>
+</body>
+</html>

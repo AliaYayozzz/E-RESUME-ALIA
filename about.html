@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding-top: 80px; /* space for fixed header */
+            background-image: url('https://www.toptal.com/designers/subtlepatterns/uploads/dust_scratches.png');
+            background-repeat: repeat;
+            background-size: auto;
+        }
+
+        /* Fixed Header */
+        header {
+            background-color: #A59088;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 999;
+        }
+
+        .logo { font-weight: bold; font-size: 24px; color: white; }
+        nav a, nav button { margin-right: 15px; text-decoration: none; font-size: 14px; }
+        nav a { color: white; }
+        nav a:hover { color: #FFD700; }
+        .dropdown-menu a:hover { background-color: #A59088; color: white !important; }
+
+        /* Section anchor fix for fixed header */
+        .section-anchor {
+            padding-top: 100px;   /* height of header */
+            margin-top: -100px;   /* negative margin to prevent layout jump */
+        }
+
+        .main-content-wrapper {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Biodata */
+        .biodata-section { margin-bottom: 30px; }
+        .biodata-section h2, .biodata-section h3 { text-align: center; }
+        .biodata-table { width: 100%; max-width: 600px; margin: 0 auto 20px auto; border-collapse: collapse; }
+        .biodata-table td, .biodata-table th { border: 1px solid #ccc; padding: 10px; }
+        .biodata-table th { background-color: #A59088; color: white; }
+
+        /* Resume */
+        #resume { max-width: 400px; margin: 30px auto; padding: 25px; 
+                  background-color: #f8f9fa; border: 1px solid #ced4da; 
+                  border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+                  text-align: center; }
+
+        /* Hobbies */
+        .hobbies-section { width: 100%; margin-bottom: 30px; text-align: center; }
+        .hobbies-title { text-align: center; font-size: 24px; font-weight: bold; margin-bottom: 20px; }
+        .hobbies-grid { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+        .hobby-frame { border: 3px solid #A59088; border-radius: 10px; padding: 15px; text-align: center; background: #fff; box-shadow: 0 2px 4px rgba(0,0,0,0.2); width: 300px; }
+        .hobby-frame img { width: 100%; border-radius: 10px; height: auto; margin-bottom: 5px; }
+        .hobby-label { font-weight: bold; margin-bottom: 10px; display: block; font-size: 18px; }
+
+        /* Family */
+        .family-section { width: 100%; margin-top: 30px; text-align: center; }
+        .family-title { font-size: 24px; font-weight: bold; margin-bottom: 20px; }
+        .family-grid { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+        .family-frame { border: 4px solid #A59088; border-radius: 10px; padding: 15px; background: #fff; text-align: center; box-shadow: 0 2px 4px rgba(0,0,0,0.2); width: 300px; }
+        .family-frame img { width: 100%; border-radius: 10px; height: auto; }
+        .family-label { margin-top: 8px; font-weight: bold; font-size: 18px; }
+
+        footer { margin-top: 40px; padding: 15px 20px; background-color: #ffffff; border-top: 1px solid #ccc; text-align: center; font-size: 0.9em; color: #555; }
+
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ALIA SYUHADA</div>
+    <nav class="d-flex align-items-center">
+        <a href="home.html" class="mr-3">Home</a>
+        <div class="dropdown mr-3">
+            <button class="btn btn-secondary dropdown-toggle" type="button" id="aboutDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" 
+                    style="background-color: #A59088; border: none; color: white;">
+                About Me
+            </button>
+            <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                <a class="dropdown-item" href="#biodata">My Biodata</a>
+                <a class="dropdown-item" href="#resume">My Resume</a>
+                <a class="dropdown-item" href="#hobbies">My Hobbies</a>
+                <a class="dropdown-item" href="#family">My Family Gallery</a>
+            </div>
+        </div>
+        <a href="education.html" class="mr-3">Education</a>
+        <a href="skills.html" class="mr-3">Skills</a>
+        <a href="volunteers.html" class="mr-3">Volunteers</a>
+        <a href="contact.html">Contacts</a>
+    </nav>
+</header>
+
+<div class="main-content-wrapper">
+
+    <section id="biodata" class="biodata-section section-anchor">
+        <h2>My Biodata</h2>
+        <table class="biodata-table">
+            <tr><th colspan="2">Personal Information</th></tr>
+            <tr><td>Full Name</td><td>Alia Syuhada Binti Hishamuddin</td></tr>
+            <tr><td>Date of Birth</td><td>10 November 2003</td></tr>
+            <tr><td>Age</td><td>22 Years Old</td></tr>
+            <tr><td>Place of Birth</td><td>Hospital Sultanah Nur Zahirah Kuala Terengganu, Terengganu, Malaysia</td></tr>
+            <tr><td>Hometown</td><td>Marang, Terengganu</td></tr>
+            <tr><td>Current Residence</td><td>Universiti Teknologi Mara Cawangan Kedah, Sungai Petani, Kedah</td></tr>
+            <tr><td>Nationality</td><td>Malaysian</td></tr>
+            <tr><td>Religion</td><td>Islam</td></tr>
+            <tr><td>Email</td><td>aliasyuhada0502@gmail.com</td></tr>
+            <tr><td>Phone Number</td><td>013-9377651</td></tr>
+            <tr><td>Languages</td><td>Malay (Fluent), English (Fluent)</td></tr>
+        </table>
+        <p>
+        <h3>About Me</h3>  </p>
+        <p>
+           I am a dedicated and disciplined student pursuing a Bachelor of Information Science (Hons) in Library Management at the Faculty of Information Science. I value continuous learning and personal development, and I actively engage in co-curricular activities, leadership roles, and academic projects. I strive to carry out responsibilities with professionalism and integrity, and I am committed to improving my skills and contributing effectively in any environment.
+        </p>
+    </section>
+
+  <section id="resume" class="section-anchor">
+    <h2 style="text-align:center; color:#000000;">My Resume</h2>
+
+    <p style="text-align:center; font-size: 0.95em; color: #495057; margin-bottom: 15px;">
+        Access my professional resume in PDF format below:
+    </p>
+
+    <div style="max-width: 400px; margin: 0 auto 20px auto; padding: 25px; background-color: #f8f9fa; border: 1px solid #ced4da; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center;">
+        <select onchange="if(this.value) window.open(this.value,'_blank')" 
+                style="width: 100%; padding: 10px 15px; font-size: 1em; border: 1px solid #A5988; border-radius: 8px; background-color: #A59088; cursor: pointer;">
+            <option value="">Select Option</option>
+            <option value="resume.pdf">View My Resume (PDF)</option>
+        </select>
+        <p style="margin-top: 15px; font-size: 0.85em; color: #6c757d;">Click to open in a new tab</p>
+    </div>
+</section>
+
+
+
+    <div id="hobbies" class="hobbies-section section-anchor">
+        <h2 class="hobbies-title">My Hobbies</h2>
+        <div class="hobbies-grid">
+            <div class="hobby-frame"><span class="hobby-label">Travel with friends</span><img src="tv1.jpeg"><img src="tv2.jpeg"><img src="tv3.jpeg"></div>
+            <div class="hobby-frame"><span class="hobby-label">Watching Movies</span><img src="mv1.jpg"><img src="mv2.jpg"><img src="mv3.jpg"></div>
+            <div class="hobby-frame"><span class="hobby-label">Listening Music</span><img src="ms1.png"><img src="ms2.jpg"><img src="ms3.jpg"></div>
+        </div>
+    </div>
+
+
+    <div id="family" class="family-section section-anchor">
+        <h2 class="family-title">My Family Gallery</h2>
+        <div class="family-grid">
+            <div class="family-frame"><img src="me.jpeg" alt="Me"><div class="family-label">Me</div></div>
+            <div class="family-frame"><img src="mom.jpeg" alt="Mother"><div class="family-label">Mother</div></div>
+            <div class="family-frame"><img src="dad.jpeg" alt="Father"><div class="family-label">Father</div></div>
+            <div class="family-frame"><img src="obr.jpeg" alt="Older Brother"><div class="family-label">Brother</div></div>
+            <div class="family-frame"><img src="ybr.jpeg" alt="Younger Brother"><div class="family-label">Younger Brother</div></div>
+            <div class="family-frame"><img src="yss1.jpeg" alt="Younger Sister 1"><div class="family-label">Younger Sister</div></div>
+            <div class="family-frame"><img src="yss2.jpeg" alt="Younger Sister 2"><div class="family-label">Youngest Sister</div></div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <div class="footer-info">
+        <p>🌐 Recommended: Latest Chrome, Firefox, or Edge | 🖥️ Best View: 1280x720+</p>
+        <p class="last-updated">📅 Last Updated: 11 December 2025</p>
+    </div>
+    <p>&copy; 2025 Alia Syuhada. All rights reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
+

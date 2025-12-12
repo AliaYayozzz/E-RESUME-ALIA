@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Volunteers & Achievements</title>
+<link rel="stylesheet"  href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"> 
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-image: url('https://www.toptal.com/designers/subtlepatterns/uploads/dust_scratches.png');
+        background-repeat: repeat;
+        background-size: auto;
+    }
+
+    header {
+        background-color: #A59088;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+    }
+
+    .logo {
+        font-weight: bold;
+        font-size: 24px;
+        color: #fff;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex: 1;
+    }
+
+    nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 500;
+        transition: 0.3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+        color: #FFD700;
+    }
+
+    .container.mt-4 {
+        max-width: 900px;
+        margin: 40px auto;
+    }
+
+    h2 {
+        text-align: center;
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 40px;
+        position: relative;
+        color: #333;
+    }
+
+    h2::after {
+        content: '';
+        display: block;
+        width: 80px;
+        height: 3px;
+        background-color: #007bff;
+        margin: 10px auto 0;
+        border-radius: 2px;
+    }
+
+    .card {
+        border-left: 6px solid #007bff;
+        border-radius: 12px;
+        padding: 20px;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+    }
+
+    .card-header {
+        font-weight: 600;
+        font-size: 1.1rem;
+        text-align: center;
+        color: #007bff;
+    }
+
+    .card-body p {
+        text-align: center;
+        color: #555;
+        margin-bottom: 5px;
+    }
+
+    .card-header img {
+        height: 55px !important;
+        margin-right: 12px;
+    }
+
+    @media(max-width:768px){
+        .card-body p {
+            font-size: 0.9rem;
+        }
+    }
+
+    footer {
+        margin-top: 40px;
+        padding: 15px 20px;
+        background-color: #fff;
+        border-top: 1px dashed #ccc;
+        text-align: center;
+        font-size: 0.9em;
+        color: #555;
+    }
+</style>
+</head>
+
+<body>
+<header>
+    <div class="logo">ALIA SYUHADA</div>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About me</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="volunteers.html" class="active">Volunteers</a>
+        <a href="contact.html">Contacts</a>
+    </nav>
+</header>
+
+<div class="container mt-4">
+    <h2>🎖 Volunteer & Achievement Experiences</h2>
+    <div class="row">
+
+        <!-- Dean's List Achievements -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header" data-toggle="collapse" data-target="#deanlistDropdown" style="cursor:pointer;">
+                    <img src="uitmlencana.png"> 
+                    Dean's List Achievement - Semester 3 & 4
+                </div>
+                <div id="deanlistDropdown" class="collapse card-body">
+                    <p>UiTM Kedah Branch</p>
+                    <p>Recognized for outstanding academic performance for Semester 3 & 4.</p>
+                    <h6>📜 Evidence</h6>
+                    <img src="ADsem3.jpeg" class="img-fluid mb-2" alt="Dean List Sem 3">
+                    <img src="ADsem4.jpeg" class="img-fluid mb-2" alt="Dean List Sem 4">
+                </div>
+            </div>
+        </div>
+
+        <!-- SULAM Programme -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header" data-toggle="collapse" data-target="#sulamDropdown" style="cursor:pointer;">
+                    <img src="uitmlencana.png"> 
+                    Secretary, SULAM Malaysia–Indonesia Programme
+                </div>
+                <div id="sulamDropdown" class="collapse card-body">
+                    <p>UiTM Kedah Branch</p>
+                    <p>Handled communication and documentation between UiTM Kedah and Universitas Negeri Malang. Create the proposal for this program.</p>
+                    <h6>📸 Evidence</h6>
+                    <h4> Alia as a Secretary and Suhailah as Assistant Secretary</h4>
+                    <img src="secnasstsecS.jpeg" class="img-fluid mb-2">
+                    <h4> Proposal SULAM </h4>
+                    <a href="proposalSULAMindo.pdf" class="btn btn-primary" download>Proposal File</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Book Publishing Project -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header" data-toggle="collapse" data-target="#bookDropdown" style="cursor:pointer;">
+                    <img src="uitmlencana.png"> 
+                    Secretary, Book Publishing Project (IML588)
+                </div>
+                <div id="bookDropdown" class="collapse card-body">
+                    <p>UiTM Kedah Branch</p>
+                    <p>Coordinated meetings and managed documentation for academic publication.</p>
+                    <h6>📸 Evidence</h6>
+                    <h4> Alia as Secretary and Aizah as Assistant Secretary</h4>
+                    <img src="secnasstsecB.jpeg" class="img-fluid mb-2">
+                    <h4>Guideline @ Template of Book Content</h4>
+                    <a href="glB.pdf" class="btn btn-primary" download>Guideline</a>
+                    <h4>eBook</h4>
+                    <a href="https://online.fliphtml5.com/fedpx/onio/#p=1" target="_blank" class="btn btn-primary">📖 Read eBook</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sport Fiesta -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header" data-toggle="collapse" data-target="#fiestaDropdown" style="cursor:pointer;">
+                    <img src="uitmlencana.png"> 
+                    Executive Committee (Programme & Secretariat), Sport Fiesta
+                </div>
+                <div id="fiestaDropdown" class="collapse card-body">
+                    <p>UiTM Kedah Branch</p>
+                    <p>Assisted in planning and organizing the Sport Fiesta.</p>
+                    <h6>📸 Evidence</h6>
+                    <img src="sf1.jpeg" class="img-fluid mb-2">
+                    <img src="sf2.jpeg" class="img-fluid mb-2">
+                    <img src="sf3.jpeg" class="img-fluid mb-2">
+                </div>
+            </div>
+        </div>
+
+        <!-- SMK Uniform & Webinar -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header" data-toggle="collapse" data-target="#smkbsDropdown" style="cursor:pointer;">
+                    <img src="smkbslencana.jpg"> 
+                    Uniform Body Camp & Webinar Participation
+                </div>
+                <div id="smkbsDropdown" class="collapse card-body">
+                    <p>SMK Bukit Sawa</p>
+                    <p>Participated in national and state-level uniform body programmes.</p>
+                    <h6>📸 Evidence</h6>
+                    <h5>• Perkhemahan Badan Beruniform Tingkatan Enam Zon Timur (Peringkat Kebangsaan)</h5>
+                    <img src="camping1.jpeg" class="img-fluid mb-2">
+                    <img src="camping2.jpeg" class="img-fluid mb-2">
+                    <img src="camping3.jpeg" class="img-fluid mb-2">
+                    <img src="camping4.jpeg" class="img-fluid mb-2">
+                    <h5>• Webinar Skim Lencana & Majlis Vilgil Pengakap Kelana (Peringkat Negeri Terengganu)</h5>
+                    <img src="kursus1.jpeg" class="img-fluid mb-2">
+                    <img src="kursus2.jpeg" class="img-fluid mb-2">
+                    <img src="kursus3.jpeg" class="img-fluid mb-2">
+                </div>
+            </div>
+        </div>
+
+        <!-- Secretary, School Bowling Sports Club -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header" data-toggle="collapse" data-target="#smkssDropdown" style="cursor:pointer;">
+                    <img src="smksslencana.png"> 
+                    Secretary, School Bowling Sports Club
+                </div>
+                <div id="smkssDropdown" class="collapse card-body">
+                    <p>SMK Sultan Sulaiman</p>
+                    <p>Managed documentation, member records, and meeting minutes.</p>
+                    <h6>📸 Evidence</h6>
+                    <img src="orgchrtbowling.jpeg" class="img-fluid mb-2">
+                    <img src="bowreportbyme.jpeg" class="img-fluid mb-2">
+                    <img src="bowactbyme.jpeg" class="img-fluid mb-2">
+                </div>
+            </div>
+        </div>
+
+        <!-- Treasurer, School Cooperative Board -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header" data-toggle="collapse" data-target="#tmisCoopDropdown" style="cursor:pointer;">
+                    <img src="smktmislencana.png"> 
+                    Treasurer, School Cooperative Board
+                </div>
+                <div id="tmisCoopDropdown" class="collapse card-body">
+                    <p>SMK Tengku Muhammad Ismail</p>
+                    <p>Managed financial records and coordinated cooperative activities.</p>
+                    <h6>📸 Evidence</h6>
+                    <img src="pengawaskoperasi1.jpeg" class="img-fluid mb-2">
+                    <img src="pengawaskoperasi2.jpeg" class="img-fluid mb-2">
+                </div>
+            </div>
+        </div>
+
+        <!-- Secretary, Girl Guides Association -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header" data-toggle="collapse" data-target="#tmisGirlDropdown" style="cursor:pointer;">
+                    <img src="smktmislencana.png"> 
+                    Secretary, Girl Guides Association Malaysia
+                </div>
+                <div id="tmisGirlDropdown" class="collapse card-body">
+                    <p>SMK Tengku Muhammad Ismail</p>
+                    <p>Handled administrative tasks, documented meetings, and planned activities.</p>
+                    <h6>📸 Evidence</h6>
+                    <img src="panduputeri.jpeg" class="img-fluid mb-2">
+                </div>
+            </div>
+        </div>
+
+        <!-- Assistant Treasurer, Volleyball Club -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header" data-toggle="collapse" data-target="#tmisVolleyDropdown" style="cursor:pointer;">
+                    <img src="smktmislencana.png"> 
+                    Assistant Treasurer, Volleyball Club
+                </div>
+                <div id="tmisVolleyDropdown" class="collapse card-body">
+                    <p>SMK Tengku Muhammad Ismail</p>
+                    <p>Assisted in managing financial matters and coordinating training.</p>
+                    <h6>📸 Evidence</h6>
+                    <img src="volleyball.jpeg" class="img-fluid mb-2">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <div class="footer-info">
+        <p>🌐 Recommended: Latest Chrome, Firefox, or Edge | 🖥️ Resolution: 1280x720 or higher</p>
+        <p class="last-updated">📅 Last Updated: 11 December 2025</p>
+    </div>
+    <center>
+        <p>&copy; 2025 Alia Syuhada. All rights reserved.</p>
+    </center>
+</footer>
+
+</body>
+</html>
